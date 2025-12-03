@@ -1,0 +1,32 @@
+ #   Column                            Non-Null Count  Dtype  
+---  ------                            --------------  -----  
+ 0   id                                20 non-null     object
+ 1   symbol                            20 non-null     object
+ 2   name                              20 non-null     object
+ 3   image                             20 non-null     object
+ 4   current_price                     20 non-null     float64
+ 5   market_cap                        20 non-null     int64
+ 6   market_cap_rank                   20 non-null     int64
+ 7   fully_diluted_valuation           20 non-null     int64
+ 8   total_volume                      20 non-null     int64
+ 9   high_24h                          20 non-null     float64
+ 10  low_24h                           20 non-null     float64
+ 11  price_change_24h                  20 non-null     float64
+ 12  price_change_percentage_24h       20 non-null     float64
+ 13  market_cap_change_24h             20 non-null     float64
+ 14  market_cap_change_percentage_24h  20 non-null     float64
+ 15  circulating_supply                20 non-null     float64
+ 16  total_supply                      20 non-null     float64
+ 17  max_supply                        9 non-null      float64
+ 18  ath                               20 non-null     float64
+ 19  ath_change_percentage             20 non-null     float64
+ 20  ath_date                          20 non-null     object
+ 21  atl                               20 non-null     float64
+ 22  atl_change_percentage             20 non-null     float64
+ 23  atl_date                          20 non-null     object
+ 24  roi                               2 non-null      object
+ 25  last_updated                      20 non-null     object
+
+
+
+ {"prices":[[1764201600000,90474.22677969698],[1764288000000,91279.06057176423],[1764374400000,90950.37695910994],[1764460800000,90841.45258193677],[1764547200000,90406.28448571145],[1764633600000,86281.49519776918],[1764720000000,91344.73275150165],[1764799021000,93489.85446198996]],"market_caps":[[1764201600000,1806439309544.997],[1764288000000,1821778517479.9226],[1764374400000,1814919896425.4082],[1764460800000,1812771321410.9438],[1764547200000,1807818977105.3909],[1764633600000,1723547230444.7913],[1764720000000,1824843161126.1372],[1764799021000,1865044562394.8513]],"total_volumes":[[1764201600000,69690430587.90018],[1764288000000,59295194347.668594],[1764374400000,62833195066.53989],[1764460800000,39253888201.69327],[1764547200000,40334819409.843475],[1764633600000,92988982967.24597],[1764720000000,83138039128.81346],[1764799021000,79445315677.59496]]}
